@@ -72,6 +72,9 @@ body::after { bottom: -30vmax; right: -30vmax; background: rgba(224, 92, 255, .1
 .ico.podcast { background: #FF0000; }
 .campanha { border: 2px solid #FF0000; }
 .campanha .selo { background: #FFE5E5; color: #B00000; }
+.ico.hub { background: #22E07A; color: #0C0816; }
+.hub-destaque { border: 2px solid #22E07A; box-shadow: 0 0 24px rgba(34, 224, 122, .25); }
+.hub-destaque .selo { background: #DFFBEA; color: #0B6B37; }
 .rotulo { margin: 0; font-family: var(--pixel); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 .topo .rotulo { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid rgba(255, 255, 255, .12); border-radius: 8px; background: rgba(23, 16, 36, .75); color: #F3F1F8; }
 .rec { width: 8px; height: 8px; border-radius: 50%; background: #22E07A; box-shadow: 0 0 0 3px rgba(34,224,122,.25), 0 0 10px rgba(34,224,122,.9); animation: pisca 1.2s steps(2) infinite; }
@@ -147,6 +150,14 @@ body::after { bottom: -30vmax; right: -30vmax; background: rgba(224, 92, 255, .1
   </header>
 
   <main class="lista">
+    <!-- Marvee Hub: citado na Parte 4 da série Pensamentos Aleatórios ("link na bio") -->
+    <a class="item hub-destaque" href="https://marvee.com.br/hub?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=pensamentos-aleatorios" target="_blank" rel="noopener" style="--i:0">
+      <span class="ico hub" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>
+      </span>
+      <span class="item-texto"><b>Marvee Hub</b><small>A IA que entende sua empresa</small></span>
+      <span class="selo">Conhecer</span>
+    </a>
     <!-- Campanha temporária (desafio Criativos SA, até o fim de nov/2026): remover depois -->
     <a class="item campanha" href="https://youtube.com/@criativos.podcast" target="_blank" rel="noopener" style="--i:0">
       <span class="ico podcast" aria-hidden="true">
